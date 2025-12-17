@@ -1,0 +1,25 @@
+.color-btn {
+    width: 200px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+    background: #8bc3fa;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#box {
+    width: 200px;
+    height: 200px;
+    background: orange;
+    margin-top: 20px;
+}
+
+.hide {
+    display: none;
+}
+#toggle-btn{
+    background-color: #f48804;
+}
